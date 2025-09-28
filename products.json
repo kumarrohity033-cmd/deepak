@@ -1,0 +1,18 @@
+{
+    "men": [
+        { "name": "Men's T-Shirt", "price": "$25", "img": "images/product1.jpg", "sizes": ["S", "M", "L", "XL"] },
+        { "name": "Men's Jeans", "price": "$50", "img": "images/product2.jpg", "sizes": ["30", "32", "34", "36"] }
+    ],
+    "women": [
+        { "name": "Women's Dress", "price": "$60", "img": "images/product3.jpg", "sizes": ["S", "M", "L"] },
+        { "name": "Women's Blouse", "price": "$40", "img": "images/product4.jpg", "sizes": ["XS", "S", "M", "L"] }
+    ],
+    "kids": [
+        { "name": "Kids' T-Shirt", "price": "$15", "img": "images/product5.jpg", "sizes": ["2T", "3T", "4T"] },
+        { "name": "Kids' Shorts", "price": "$20", "img": "images/product6.jpg", "sizes": ["2T", "3T", "4T"] }
+    ],
+    "festive": [
+        { "name": "Festive Kurta", "price": "$70", "img": "images/product7.jpg", "sizes": ["M", "L", "XL"] },
+        { "name": "Festive Saree", "price": "$120", "img": "images/product8.jpg", "sizes": ["Free Size"] }
+    ]
+}

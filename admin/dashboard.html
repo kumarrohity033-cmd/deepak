@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - StyleReady</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Admin Dashboard</h1>
+            <button id="logout-btn" class="btn">Logout</button>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <section class="add-product">
+                <h2>Add Product</h2>
+                <form id="add-product-form">
+                    <div class="form-group">
+                        <label for="category">Category</label>
+                        <select id="category" name="category" required>
+                            <option value="men">Men</option>
+                            <option value="women">Women</option>
+                            <option value="kids">Kids</option>
+                            <option value="festive">Festive</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="product-name">Product Name</label>
+                        <input type="text" id="product-name" name="product-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="price">Price</label>
+                        <input type="text" id="price" name="price" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="image">Image URL</label>
+                        <input type="text" id="image" name="image" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="sizes">Sizes (comma-separated)</label>
+                        <input type="text" id="sizes" name="sizes" required>
+                    </div>
+                    <button type="submit" class="btn">Add Product</button>
+                </form>
+            </section>
+            <section class="product-list">
+                <h2>Product List</h2>
+                <div id="product-list-container"></div>
+            </section>
+        </div>
+    </main>
+    <script src="admin.js"></script>
+</body>
+</html>
